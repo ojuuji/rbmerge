@@ -1,10 +1,4 @@
-/app/build
-/app/node_modules
-/app/src/data/*.json
-/app/.env.local
-/app/.env.*.local
 /tables/rb.db*
-/www/app
 /www/.bundle
 /www/js/rbmerge.js
 /www/js/rbmerge.meta.js

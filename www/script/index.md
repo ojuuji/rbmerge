@@ -53,7 +53,7 @@ Save it to a file, and, when saving, select "HTML Only" (available in all major 
 ```diff
  <script type="text/javascript" src="https://rebrickable.com/static/plugins/jquery/jquery-3.5.1.min.js"></script>
  <script type="text/javascript" src="https://rebrickable.com/static/plugins/lazyload/jquery.lazyloadxt.extra.min.js"></script>
-+<script type="text/javascript" src="https://ojuuji.github.io/rbmerge/js/rbmerge.js"></script>
++<script type="text/javascript" src="https://rbmerge.ojuuji.com/js/rbmerge.js"></script>
  </body>
 ```
 

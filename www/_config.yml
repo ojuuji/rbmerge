@@ -16,6 +16,7 @@ port: 4010
 title: RBmerge
 lang: "en"
 description: Userscript to merge inventories from Rebrickable.
+url: "https://rbmerge.ojuuji.com"
 
 theme: jekyll-theme-primer
 

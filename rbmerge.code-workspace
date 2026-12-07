@@ -15,14 +15,6 @@
 		},
 		"rubyLsp.rubyVersionManager": {
 			"identifier": "none"
-		},
-		"cSpell.words": [
-			"lazyloadxt",
-			"rbmerge",
-			"Rebrickable",
-			"rels",
-			"Tampermonkey",
-			"userscript"
-		]
+		}
 	}
 }

@@ -4,7 +4,7 @@
 // @author       Mikalai Ananenka
 // @license      MIT
 // @homepageURL  https://ojuuji.github.io/rbmerge/
-// @icon         https://ojuuji.github.io/rbmerge/app/logo.svg
+// @icon         https://ojuuji.github.io/rbmerge/images/logo.svg
 // @updateURL    https://ojuuji.github.io/rbmerge/js/rbmerge.meta.js
 // @downloadURL  https://ojuuji.github.io/rbmerge/js/rbmerge.js
 // @supportURL   https://github.com/ojuuji/rbmerge/issues

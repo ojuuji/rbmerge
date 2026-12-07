@@ -330,13 +330,13 @@ function filter() {
   const filterColor = options_['filter_color'].toLowerCase().match(/\S+/g) || [];
   const filterName = options_['filter_name'].toLowerCase().match(/\S+/g) || [];
 
-  if (filterColor.size === 0 && filterName.size === 0) {
+  if (filterColor.length === 0 && filterName.length === 0) {
     filtered_ = merged_;
     filteredCount_ = mergedCount_;
   }
   else {
-    let [filteredColor, filteredColorCount] = filterColor.size === 0 ? [merged_, mergedCount_] : filterFrom(false, merged_, filterColor);
-    [filtered_, filteredCount_] = filterName.size === 0 ? [filteredColor, filteredColorCount] : filterFrom(true, filteredColor, filterName);
+    let [filteredColor, filteredColorCount] = filterColor.length === 0 ? [merged_, mergedCount_] : filterFrom(false, merged_, filterColor);
+    [filtered_, filteredCount_] = filterName.length === 0 ? [filteredColor, filteredColorCount] : filterFrom(true, filteredColor, filterName);
   }
 
   render();

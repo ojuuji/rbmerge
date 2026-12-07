@@ -4,6 +4,10 @@ liquid:
   strict_variables: true
 
 strict_front_matter: true
+
+sass:
+  quiet_deps: true
+
 timezone: UTC
 
 host: 0.0.0.0

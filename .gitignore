@@ -1,5 +1,5 @@
+.vscode
 /tables/rb.db*
 /www/.bundle
-/www/js/rbmerge.js
-/www/js/rbmerge.meta.js
+/www/js/rbmerge.*
 /www/_site

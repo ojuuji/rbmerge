@@ -6,7 +6,7 @@
 // @homepageURL  https://rbmerge.ojuuji.com
 // @icon         https://rbmerge.ojuuji.com/images/logo.svg
 // @updateURL    https://rbmerge.ojuuji.com/js/rbmerge.meta.js
-// @downloadURL  https://rbmerge.ojuuji.com/js/rbmerge.js
+// @downloadURL  https://rbmerge.ojuuji.com/js/rbmerge.user.js
 // @supportURL   https://github.com/ojuuji/rbmerge/issues
 // @namespace    https://github.com/ojuuji/
 // @match        https://rebrickable.com/inventory/*/parts/?format=table*

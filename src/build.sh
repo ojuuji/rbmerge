@@ -20,8 +20,9 @@ DB="${WORKDIR}/../tables/rb.db"
 
 SOURCE="${WORKDIR}/rbmerge.base.js"
 SOURCE_META="${WORKDIR}/rbmerge.meta.js"
-TARGET="${WORKDIR}/../www/js/rbmerge.js"
+TARGET="${WORKDIR}/../www/js/rbmerge.user.js"
 TARGET_META="${WORKDIR}/../www/js/rbmerge.meta.js"
+TARGET_MANUAL="${WORKDIR}/../www/js/rbmerge.js"
 
 mkdir -p "$(dirname "$TARGET")"
 
@@ -40,15 +41,14 @@ echo ":: generating $(basename "$TARGET") ..."
 
 cp -f "$TARGET_META" "$TARGET"
 
-FIRST_LINE=$(grep -n 'const relsData = ' "$SOURCE" | grep -Po '^\d+') || Die "failed to get index of first line to replace"
-LAST_LINE=$(grep -n 'const colorsData = ' "$SOURCE" | grep -Po '^\d+') || Die "failed to get index of last line to replace"
+FIRST_LINE=$(grep -n 'const relsData = ' "$SOURCE" | cut -d: -f1) || Die "failed to get index of first line to replace"
+LAST_LINE=$(grep -n 'const colorsData = ' "$SOURCE" | cut -d: -f1) || Die "failed to get index of last line to replace"
 
 head -n$((FIRST_LINE-1)) "$SOURCE" >> "$TARGET"
 
-# Due to 'Content-Enconding: gzip' applying gzip+base64 here makes almost no
+# Due to 'Content-Encoding: gzip' applying gzip+base64 here makes almost no
 # difference for the serve sizes. However it avoids the need of JS escaping in
-# string literals. And smaller size finally allows to open it in GitHub online
-# viewer. So it is still worth it.
+# string literals. And smaller size allows to open it in GitHub online viewer.
 
 echo ":: building part relationships ..."
 
@@ -97,7 +97,7 @@ tail -n+$((LAST_LINE+1)) "$SOURCE" >> "$TARGET"
 TEMPLATE="${WORKDIR}/template.html"
 echo ":: embedding $(basename "$TEMPLATE") ..."
 
-TEMPLATE_LINE=$(grep -Fn "document.getElementsByTagName('body')[0].innerHTML = '{{TEMPLATE}}';" "$TARGET" | grep -Po '^\d+') || Die "failed to get line index"
+TEMPLATE_LINE=$(grep -Fn "document.getElementsByTagName('body')[0].innerHTML = '{{TEMPLATE}}';" "$TARGET" | cut -d: -f1) || Die "failed to get line index"
 
 head -n$((TEMPLATE_LINE-1)) "$TARGET" > "${TARGET}.tmp"
 echo -e "  document.getElementsByTagName('body')[0].innerHTML = \`" >> "${TARGET}.tmp"
@@ -106,5 +106,6 @@ echo '`;' >> "${TARGET}.tmp"
 tail -n+$((TEMPLATE_LINE+1)) "$TARGET" >> "${TARGET}.tmp"
 
 mv "${TARGET}.tmp" "$TARGET"
+cp "$TARGET" "$TARGET_MANUAL"
 
 echo ":: done"

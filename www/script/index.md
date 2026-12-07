@@ -32,7 +32,7 @@ I.e. you just click there `Export Parts` → `HTML Table` and instead of plain t
 
 To get this working you will need a [userscript manager](https://en.wikipedia.org/wiki/Userscript_manager).
 
-For example, to install script in Tampermonkey, open its Dashboard, then go to `Utilities` tab, paste [rbmerge.js](../js/rbmerge.js) URL in edit box `Import from URL` and click `Install` button:
+For example, to install script in Tampermonkey, open its Dashboard, then go to `Utilities` tab, paste [rbmerge.js]({{ "/js/rbmerge.user.js" | absolute_url }}) URL in edit box `Import from URL` and click `Install` button:
 
 ![How to install script in Tampermonkey](../images/script_install_tampermonkey.png)
 

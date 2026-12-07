@@ -10,6 +10,7 @@
 	"settings": {
 		"files.exclude": {
 			".bundle": true,
+			".jekyll-cache": true,
 			"_site": true,
 			"www": true
 		},

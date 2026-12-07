@@ -5,6 +5,7 @@
 /app/.env.*.local
 /tables/rb.db*
 /www/app
+/www/.bundle
 /www/js/rbmerge.js
 /www/js/rbmerge.meta.js
 /www/Gemfile.lock

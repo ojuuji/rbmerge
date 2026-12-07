@@ -1,17 +1,28 @@
 {
-    "folders": [
-        {
-            "path": "."
-        }
-    ],
-    "settings": {
-        "cSpell.words": [
-            "lazyloadxt",
-            "rbmerge",
-            "Rebrickable",
-            "rels",
-            "Tampermonkey",
-            "userscript"
-        ]
-    }
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "www"
+		}
+	],
+	"settings": {
+		"files.exclude": {
+			".bundle": true,
+			"_site": true,
+			"www": true
+		},
+		"rubyLsp.rubyVersionManager": {
+			"identifier": "none"
+		},
+		"cSpell.words": [
+			"lazyloadxt",
+			"rbmerge",
+			"Rebrickable",
+			"rels",
+			"Tampermonkey",
+			"userscript"
+		]
+	}
 }

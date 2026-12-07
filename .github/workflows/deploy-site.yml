@@ -25,30 +25,32 @@ jobs:
     runs-on: ubuntu-24.04
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
-      - name: Build rbmerge.js
-        run: ./src/build.sh
+      - name: Setup Ruby
+        uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.4"
+          bundler-cache: true
+          working-directory: www
 
       - name: Setup Pages
-        uses: actions/configure-pages@v5
+        id: pages
+        uses: actions/configure-pages@v6
 
       - name: Build with Jekyll
-        uses: actions/jekyll-build-pages@v1
-        with:
-          source: ./www/
+        working-directory: www
+        run: bundle exec jekyll build --baseurl "${{ steps.pages.outputs.base_path }}"
+        env:
+          JEKYLL_ENV: production
 
-      # after jekyll-build-pages '_site' directory is owned by root:root
-      - name: Fix permissions for artifact directory
-        run: sudo chown -R runner:docker ./_site
-
-      # plugin 'jekyll-target-blank' would help but GitHub Pages use a whitelist
-      # for plugins and that one is not in it
       - name: Fix external links
         run: find ./_site -name '*.html' | xargs sed -i 's|<a href="https://|<a target="_blank" href="https://|g'
 
       - name: Upload artifact
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: www/_site
 
   deploy:
     environment:
@@ -59,4 +61,4 @@ jobs:
     steps:
       - name: Deploy to GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5

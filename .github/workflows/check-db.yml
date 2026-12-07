@@ -15,15 +15,15 @@ jobs:
         run: |
           curl -LO https://github.com/ojuuji/rb.db/releases/download/latest/rb.db.sha256
           echo "hash=$(cut -f1 -d' ' rb.db.sha256)" >> $GITHUB_OUTPUT
-  
-      - uses: actions/cache@v4
+
+      - uses: actions/cache@v6
         id: cache
         with:
           path: rb.db.sha256
           key: rb.db hash ${{ steps.get-hash.outputs.hash }}
     outputs:
       cache-hit: ${{ steps.cache.outputs.cache-hit }}
-  
+
   deploy-site:
     needs: check-db
     if: needs.check-db.outputs.cache-hit != 'true'

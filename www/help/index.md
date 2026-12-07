@@ -78,6 +78,7 @@ The same parts of different colors are merged unconditionally. Then, basing on t
 How this is done. When processing parts list, every part is resolved to so-called _reference part_. Then all parts with the same reference part are merged together.
 
 Part is resolved to the reference part if it meets any of these criteria:
+
 - It has different color but the same part number as the reference part.
 - It is print, pattern, mold, or alternate of the reference part. This can be configured by the merge options.
 
@@ -90,6 +91,7 @@ Which one becomes the reference part in case of molds and alternates is decided 
 Merging is based on the part relationships data from Rebrickable. As a result, the merge options directly reflect some of the build matching options on Rebrickable.
 
 Available merge options:
+
 - **prints** and **patterns**. Rebrickable uses these relationships together in the build matching option _"Ignore printed and patterned part differences"_. In RBmerge these are two separate options (it was just easier to do it this way).
 - **molds**. Rebrickable uses this relation in the build matching option _"Ignore mold variations in parts"_.
 - **alternates**. Rebrickable uses this relation in the build matching option _"Consider alternate parts that can usually be used as replacements, but are not always functionally compatible"_.
@@ -110,6 +112,7 @@ Every word from the filter is matched separately. Text (i.e. the color name or t
 ### Filter Options
 
 Option `Use smart matching`, which is enabled by default, applies two additional constraints:
+
 1. When matching next word from the filter, it forbids reuse of text parts already matched by the previous words.
 2. If a filter word is a number, it must match an entire word from the text.
 

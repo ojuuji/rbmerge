@@ -19,6 +19,7 @@ Structure of the table and configuration options are described in the [Help](../
 ## Userscript Installation
 
 Userscript is the most powerful way to use this script. Once installed, you will have RBmerge functionality in HTML tables exported from the following pages:
+
 - Inventories (Sets, MOCs, Alternate Builds)
 - `My LEGO` → `All My Parts`
 - `My LEGO` → `My Part Lists`

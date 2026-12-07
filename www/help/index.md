@@ -1,3 +1,6 @@
+---
+---
+
 # Help
 
 - [Table Structure](#table-structure)

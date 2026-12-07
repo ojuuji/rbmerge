@@ -1,3 +1,6 @@
+---
+---
+
 # Script
 
 - [Userscript Installation](#userscript-installation)

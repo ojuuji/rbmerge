@@ -1,5 +1,22 @@
+liquid:
+  error_mode: strict
+  strict_filters: true
+  strict_variables: true
+
+strict_front_matter: true
+timezone: UTC
+
+host: 0.0.0.0
+port: 4010
+
 title: RBmerge
-description: Merge inventories from Rebrickable.
-author:
-  name: Mikalai Ananenka
-remote_theme: pages-themes/primer@v0.6.0
+lang: "en"
+description: Userscript to merge inventories from Rebrickable.
+
+theme: jekyll-theme-primer
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default

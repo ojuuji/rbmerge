@@ -3,7 +3,7 @@
 To generate userscript run the following command in the repository root directory:
 
 ```sh
-./script/build.sh
+./src/build.sh
 ```
 
 Script will be generated at `./www/js/rbmerge.js`.

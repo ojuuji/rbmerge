@@ -3,8 +3,8 @@ name: Build and Deploy
 on:
   push:
     paths:
-      - 'script/*.js'
-      - 'script/template.html'
+      - 'src/*.js'
+      - 'src/template.html'
       - 'www/**'
 
   workflow_dispatch:
@@ -28,7 +28,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Build rbmerge.js
-        run: ./script/build.sh
+        run: ./src/build.sh
 
       - name: Setup Pages
         uses: actions/configure-pages@v5

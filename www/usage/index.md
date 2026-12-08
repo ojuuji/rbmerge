@@ -1,7 +1,7 @@
 ---
 ---
 
-# Help
+# Usage
 
 - [Table Structure](#table-structure)
   - [Header](#header)
@@ -92,7 +92,7 @@ Merging is based on the part relationships data from Rebrickable. As a result, t
 
 Available merge options:
 
-- **prints** and **patterns**. Rebrickable uses these relationships together in the build matching option _"Ignore printed and patterned part differences"_. In RBmerge these are two separate options (it was just easier to do it this way).
+- **prints** and **patterns**. Rebrickable uses these relationships together in the build matching option _"Ignore printed and patterned part differences"_. In {{ site.title }} these are two separate options (it was just easier to do it this way).
 - **molds**. Rebrickable uses this relation in the build matching option _"Ignore mold variations in parts"_.
 - **alternates**. Rebrickable uses this relation in the build matching option _"Consider alternate parts that can usually be used as replacements, but are not always functionally compatible"_.
 - **extra**. This enables extra relationships, not listed on Rebrickable (technical details: [`part_rels_extra`](https://rbdb.ojuuji.com/#part_rels_extra)). Particular relationship type from extras is applied only if this type is generally enabled. For example, in order for extra mold relationships to be applied need to enable both **molds** and **extra** options.

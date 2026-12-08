@@ -32,7 +32,7 @@ I.e. you just click there `Export Parts` → `HTML Table` and instead of plain t
 
 To get this working you will need a [userscript manager](https://en.wikipedia.org/wiki/Userscript_manager).
 
-For example, to install script in Tampermonkey, open its Dashboard, then go to `Utilities` tab, paste [rbmerge.js]({{ "/js/rbmerge.user.js" | absolute_url }}) URL in edit box `Import from URL` and click `Install` button:
+For example, to install script in Tampermonkey, open its Dashboard, then go to `Utilities` tab, paste [rbmerge.js]({{ "/js/rbmerge.user.js" | relative_url }}) URL in edit box `Import from URL` and click `Install` button:
 
 ![How to install script in Tampermonkey](../images/script_install_tampermonkey.png)
 
@@ -40,7 +40,7 @@ Userscript manager handles auto update for the scripts, so you will not need to 
 
 ## Manual Installation
 
-In this guide will be used HTML table with all your parts. This was actually very first usage scenario of RBmerge, before an app and userscript were introduced.
+In this guide will be used HTML table with all your parts. This was actually very first usage scenario of RBmerge, before the userscript was introduced.
 
 So, first you need to export all your parts as HTML table. Log in to Rebrickable and go to `My LEGO` → `All My Parts` → `Export Parts` → `HTML Table`:
 

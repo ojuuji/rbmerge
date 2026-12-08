@@ -1,1 +1,1 @@
-[rb.db](https://ojuuji.github.io/rb.db/) is used to generate necessary parts info.
+[rb.db](https://rbdb.ojuuji.com) is used to generate necessary parts info.

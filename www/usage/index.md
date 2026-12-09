@@ -31,7 +31,7 @@ Table consists of four columns:
 
 Example:
 
-![Example of the table header](../images/example_table_header.png)
+![Example of the table header]({% link images/example_table_header.png %})
 
 ### Column #1: Reference Part Number
 
@@ -51,7 +51,7 @@ When there are more than one color in the group, number of colors is appended to
 
 For example, the following group has five part_num/color combinations in the `Colors` column, but there are only three unique colors:
 
-![Example when number of unique colors is less than total number of colors](../images/example_uniq_colors_lt_total.png)
+![Example when number of unique colors is less than total number of colors]({% link images/example_uniq_colors_lt_total.png %})
 
 ### Column #3: Colors
 
@@ -120,6 +120,6 @@ Suppose you entered part name filter "1 x 1". Without this option filtered resul
 
 |Example of "1 x 1" filter with smart matching|Example of "1 x 1" filter without smart matching|
 |---|---|
-|[![Example of "1 x 1" filter with smart matching](../images/example_filter_1_x_1_smart_on.png)](../images/example_filter_1_x_1_smart_on.png)|[![Example of "1 x 1" filter without smart matching](../images/example_filter_1_x_1_smart_off.png)](../images/example_filter_1_x_1_smart_off.png)|
+|[![Example of "1 x 1" filter with smart matching]({% link images/example_filter_1_x_1_smart_on.png %})]({% link images/example_filter_1_x_1_smart_on.png %})|[![Example of "1 x 1" filter without smart matching]({% link images/example_filter_1_x_1_smart_off.png %})]({% link images/example_filter_1_x_1_smart_off.png %})|
 
 By default only parts, which matched filters, are retained in the table. By setting option `Apply to groups instead of individual parts` this behavior can be changed to leave whole part groups to which the matched parts belong. In other words, leave entire rows intact if they contain matched parts.

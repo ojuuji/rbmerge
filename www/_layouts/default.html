@@ -7,8 +7,8 @@
 
 {% seo %}
 
-<link rel="icon" sizes="any" href="{{ "/images/logo.svg" | relative_url }}" type="image/svg" />
-<link rel="icon" sizes="48x48" href="{{ "/images/favicon.png" | relative_url }}" type="image/png" />
+<link rel="icon" sizes="any" href="{% link images/logo.svg %}" type="image/svg" />
+<link rel="icon" sizes="48x48" href="{% link images/favicon.png %}" type="image/png" />
 <link rel="stylesheet" href="{{ "/css/style.css?v=" | append: site.github.build_revision | relative_url }}">
 
 </head>
@@ -17,11 +17,11 @@
 <div class="root container-lg markdown-body">
 
 <nav>
-<span class="navbar-brand"><img class="navbar-logo" alt="Logo" src="{{ "/images/logo.svg" | relative_url }}"  width="40" height="40"> {{ site.title }}</span>
+<span class="navbar-brand"><img class="navbar-logo" alt="Logo" src="{% link images/logo.svg %}"  width="40" height="40"> {{ site.title }}</span>
 <div class="navbar-nav">
-<a class="navbar-link {% if "/" == page.url %}active{% endif %}" href="{{ "/" | relative_url }}">Home</a>
-<a class="navbar-link {% if "/installation/" == page.url %}active{% endif %}" href="{{ "/installation/" | relative_url }}">Installation</a>
-<a class="navbar-link {% if "/usage/" == page.url %}active{% endif %}" href="{{ "/usage/" | relative_url }}">Usage</a>
+<a class="navbar-link {% if "/" == page.url %}active{% endif %}" href="{% link index.md %}">Home</a>
+<a class="navbar-link {% if "/installation/" == page.url %}active{% endif %}" href="{% link installation/index.md %}">Installation</a>
+<a class="navbar-link {% if "/usage/" == page.url %}active{% endif %}" href="{% link usage/index.md %}">Usage</a>
 </div>
 </nav>
 
@@ -29,7 +29,7 @@
 
 </div>
 
-<script src="{{ "/js/anchor.min.js" | relative_url }}"></script>
+<script src="{% link js/anchor.min.js %}"></script>
 <script>anchors.add();</script>
 
 </body>

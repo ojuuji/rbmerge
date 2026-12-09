@@ -9,6 +9,6 @@ Here is an example using the [parts HTML table](https://rebrickable.com/inventor
 
 |Before|After|
 |---|---|
-|[![Original parts table](images/set_40624_original.webp)](images/set_40624_original.webp)|[![Merged parts table](images/set_40624_merged.webp)](images/set_40624_merged.webp)|
+|[![Original parts table]({% link images/set_40624_original.webp %})]({% link images/set_40624_original.webp %})|[![Merged parts table]({% link images/set_40624_merged.webp %})]({% link images/set_40624_merged.webp %})|
 
-See [Installation](installation/) to set up {{ site.title }} and [Usage](usage/) for details about the merged table and its options.
+See [Installation]({% link installation/index.md %}) to set up {{ site.title }} and [Usage]({% link usage/index.md %}) for details about the merged table and its options.
